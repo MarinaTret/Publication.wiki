@@ -1,17 +1,1 @@
-Welcome to the Publication wiki!
-![ChatGPT Image 28 окт  2025 г , 19_56_22](https://github.com/user-attachments/assets/ebb645e7-ca71-41e2-b373-ddba19ecb097)
-![ChatGPT Image 28 окт  2025 г , 20_06_17](https://github.com/user-attachments/assets/f9d0a6ab-aabf-48e5-9846-3ebca902d5e6)
-![ChatGPT Image 28 окт  2025 г , 20_09_51](https://github.com/user-attachments/assets/69f05694-8078-4d74-b2b2-648db399138f)
-![ChatGPT Image 28 окт  2025 г , 20_57_26](https://github.com/user-attachments/assets/d266cc8e-d3a5-412b-acdb-b73ce0d30679)
-![ChatGPT Image 28 окт  2025 г , 21_09_40](https://github.com/user-attachments/assets/75dbbec7-e0aa-4105-ac24-45723f834187)
-![ChatGPT Image 28 окт  2025 г , 23_05_07 (1)](https://github.com/user-attachments/assets/62baa506-e396-4960-bd70-5e675195e822)
-![ChatGPT Image 28 окт  2025 г , 23_47_52](https://github.com/user-attachments/assets/f898e22c-d4a8-4f2c-9f34-1ad757169057)
-![ChatGPT Image 28 окт  2025 г , 23_54_42](https://github.com/user-attachments/assets/573b337d-d615-4eaf-81b9-408e087cfd9c)
-![ChatGPT Image 29 окт  2025 г , 00_02_12](https://github.com/user-attachments/assets/36cdd5cf-815e-45ec-8ca2-2a7a49cdab7e)
-![ChatGPT Image 29 окт  2025 г , 00_08_17](https://github.com/user-attachments/assets/5e9217f6-8c46-475d-b64c-831b4c61e71d)
-![ChatGPT Image 29 окт  2025 г , 00_15_07](https://github.com/user-attachments/assets/643d268d-6013-42f4-80b1-f7031aacace6)
-![ChatGPT Image 29 окт  2025 г , 00_24_52](https://github.com/user-attachments/assets/4a26d1da-8b6a-4773-9591-a6a26716fbd7)
-![ChatGPT Image 29 окт  2025 г , 00_33_17](https://github.com/user-attachments/assets/dc25bd53-66df-4ef2-9b61-f760b36e0980)
-![ChatGPT Image 29 окт  2025 г , 16_04_57](https://github.com/user-attachments/assets/cff622ca-b38c-40d1-b755-c475038e5e94)
-![ChatGPT Image 29 окт  2025 г , 17_18_49](https://github.com/user-attachments/assets/31d95ee0-604e-4014-a80b-f779c86f07b6)
-![ChatGPT Image 29 окт  2025 г , 17_51_26](https://github.com/user-attachments/assets/2e18ad40-5005-4ddc-a845-6ce5aa5b19c6)
+
